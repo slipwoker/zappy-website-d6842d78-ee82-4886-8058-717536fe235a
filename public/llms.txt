@@ -7,69 +7,69 @@
 ## Pages
 
 ### בית
-https://-d6842d78.zappy5.app
+https://example.com
 מחפשים טיפול זוגי לשלום בית שישנה את חייכם? באתר שלנו תמצאו כלים מעשיים, הכוונה מקצועית וליווי צמוד שיחזירו את האהבה וההרמוניה הביתה. אל תחכו שהמשבר יגיע — התחילו לבנות זוגיות חזקה ומאושרת עוד היום.
 
 ### שירותים
-https://-d6842d78.zappy5.app/services
+https://example.com/services
 מגוון שירותי טיפול זוגי לשלום בית בהתאמה אישית: סדנאות, אימון זוגי פרטני וייעוץ מקצועי שיעזרו לכם לפתור קונפליקטים, לשפר תקשורת ולבנות זוגיות איתנה. הצעד הראשון לחיים משותפים טובים יותר מתחיל כאן.
 
 ### אודות
-https://-d6842d78.zappy5.app/about
+https://example.com/about
 מי אנחנו? צוות של מאמני זוגיות מומלצים בישראל עם ניסיון עשיר בליווי מאות זוגות בדרך לשלום בית. אנו מאמינים שבכל משבר טמונה הזדמנות לצמיחה, ומביאים גישה ייחודית, חמה ומקצועית לכל מפגש. הצטרפו לאלפי זוגות שכבר שינו את חייהם.
 
 ### צור קשר
-https://-d6842d78.zappy5.app/contact
+https://example.com/contact
 מוכנים לעשות את הצעד האמיץ לקראת זוגיות טובה יותר? צרו איתנו קשר עוד היום לקביעת פגישת ייעוץ ראשונית ללא התחייבות. צוות &#39;תכשירים לשלום בית&#39; כאן כדי להקשיב, להבין ולהתאים לכם את המסלול המדויק שיחזיר את האור הביתה.
 
 ### Products
-https://-d6842d78.zappy5.app/products
+https://example.com/products
 המוצרים שלנו - תכשירים לשלום בית
 
 ### Cart
-https://-d6842d78.zappy5.app/cart
+https://example.com/cart
 עגלת הקניות שלך
 
 ### Checkout
-https://-d6842d78.zappy5.app/checkout
+https://example.com/checkout
 תשלום
 
 ### Login
-https://-d6842d78.zappy5.app/login
+https://example.com/login
 התחברות לקוחות
 
 ### Account
-https://-d6842d78.zappy5.app/account
+https://example.com/account
 החשבון שלי
 
 ### Order Success
-https://-d6842d78.zappy5.app/order-success
+https://example.com/order-success
 תודה על ההזמנה
 
 ### Product Detail
-https://-d6842d78.zappy5.app/product/:slug
+https://example.com/product/:slug
 פרטי המוצר - תכשירים לשלום בית
 
 ### Category
-https://-d6842d78.zappy5.app/category/:slug
+https://example.com/category/:slug
 מוצרים - תכשירים לשלום בית
 
 ### תודה על פנייתך
-https://-d6842d78.zappy5.app/thank-you
+https://example.com/thank-you
 תכשירים לשלום בית - תודה על פנייתך
 
 ## Legal & Policy
 
 ### Privacy Policy
-https://-d6842d78.zappy5.app/privacy
+https://example.com/privacy
 Information about how user data is collected, stored, and protected.
 
 ### Terms & Conditions
-https://-d6842d78.zappy5.app/terms
+https://example.com/terms
 Legal terms describing service usage, rights, and policies.
 
 ### Accessibility Statement
-https://-d6842d78.zappy5.app/accessibility
+https://example.com/accessibility
 Information about WCAG compliance and accessibility features.
 
 ---
@@ -97,8 +97,8 @@ General
 
 # Machine-readable feeds
 
-- Sitemap (XML): https://-d6842d78.zappy5.app/sitemap.xml
-- Robots: https://-d6842d78.zappy5.app/robots.txt
-- Flattened page text (for LLMs): https://-d6842d78.zappy5.app/llms-full.txt
-- Products (JSON): https://-d6842d78.zappy5.app/products.json
-- Products (Google Merchant RSS): https://-d6842d78.zappy5.app/product-feed.xml
+- Sitemap (XML): https://example.com/sitemap.xml
+- Robots: https://example.com/robots.txt
+- Flattened page text (for LLMs): https://example.com/llms-full.txt
+- Products (JSON): https://example.com/products.json
+- Products (Google Merchant RSS): https://example.com/product-feed.xml

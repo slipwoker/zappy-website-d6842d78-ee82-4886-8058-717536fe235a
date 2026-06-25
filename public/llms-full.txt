@@ -2,13 +2,13 @@
 
 צור דף נחיתה
 
-Source: https://-d6842d78.zappy5.app
+Source: https://example.com
 
 ---
 
 ## גלו את הסוד לזוגיות מושלמת — תכשירים לשלום בית
 
-URL: https://-d6842d78.zappy5.app
+URL: https://example.com
 Description: מחפשים טיפול זוגי לשלום בית שישנה את חייכם? באתר שלנו תמצאו כלים מעשיים, הכוונה מקצועית וליווי צמוד שיחזירו את האהבה וההרמוניה הביתה. אל תחכו שהמשבר יגיע — התחילו לבנות זוגיות חזקה ומאושרת עוד היום.
 
 גלו את הסוד לזוגיות מושלמת — תכשירים לשלום בית
@@ -475,7 +475,7 @@ Description: מחפשים טיפול זוגי לשלום בית שישנה את 
 
 ## השירותים שיחזירו את השקט לחייכם — תכשירים לשלום בית
 
-URL: https://-d6842d78.zappy5.app/services
+URL: https://example.com/services
 Description: מגוון שירותי טיפול זוגי לשלום בית בהתאמה אישית: סדנאות, אימון זוגי פרטני וייעוץ מקצועי שיעזרו לכם לפתור קונפליקטים, לשפר תקשורת ולבנות זוגיות איתנה. הצעד הראשון לחיים משותפים טובים יותר מתחיל כאן.
 
 השירותים שיחזירו את השקט לחייכם — תכשירים לשלום בית
@@ -962,7 +962,7 @@ Description: מגוון שירותי טיפול זוגי לשלום בית בה�
 
 ## הכירו את המומחים שמאחורי ההצלחה — תכשירים לשלום בית
 
-URL: https://-d6842d78.zappy5.app/about
+URL: https://example.com/about
 Description: מי אנחנו? צוות של מאמני זוגיות מומלצים בישראל עם ניסיון עשיר בליווי מאות זוגות בדרך לשלום בית. אנו מאמינים שבכל משבר טמונה הזדמנות לצמיחה, ומביאים גישה ייחודית, חמה ומקצועית לכל מפגש. הצטרפו לאלפי זוגות שכבר שינו את חייהם.
 
 הכירו את המומחים שמאחורי ההצלחה — תכשירים לשלום בית
@@ -1392,7 +1392,7 @@ Description: מי אנחנו? צוות של מאמני זוגיות מומלצי
 
 ## השאירו פרטים ונתחיל במסע לשינוי — תכשירים לשלום בית
 
-URL: https://-d6842d78.zappy5.app/contact
+URL: https://example.com/contact
 Description: מוכנים לעשות את הצעד האמיץ לקראת זוגיות טובה יותר? צרו איתנו קשר עוד היום לקביעת פגישת ייעוץ ראשונית ללא התחייבות. צוות &#39;תכשירים לשלום בית&#39; כאן כדי להקשיב, להבין ולהתאים לכם את המסלול המדויק שיחזיר את האור הביתה.
 
 השאירו פרטים ונתחיל במסע לשינוי — תכשירים לשלום בית
@@ -1789,7 +1789,7 @@ Description: מוכנים לעשות את הצעד האמיץ לקראת זוג�
 
 ## מוצרים
 
-URL: https://-d6842d78.zappy5.app/products
+URL: https://example.com/products
 Description: המוצרים שלנו - תכשירים לשלום בית
 
 מוצרים - תכשירים לשלום בית
@@ -2046,7 +2046,7 @@ Description: המוצרים שלנו - תכשירים לשלום בית
 
 ## עגלת קניות
 
-URL: https://-d6842d78.zappy5.app/cart
+URL: https://example.com/cart
 Description: עגלת הקניות שלך
 
 עגלת קניות - תכשירים לשלום בית
@@ -2279,7 +2279,7 @@ Description: עגלת הקניות שלך
 
 ## תשלום
 
-URL: https://-d6842d78.zappy5.app/checkout
+URL: https://example.com/checkout
 Description: תשלום
 
 תשלום - תכשירים לשלום בית
@@ -2698,7 +2698,7 @@ Description: תשלום
 
 ## התחברות
 
-URL: https://-d6842d78.zappy5.app/login
+URL: https://example.com/login
 Description: התחברות לקוחות
 
 התחברות - תכשירים לשלום בית
@@ -2938,7 +2938,7 @@ Description: התחברות לקוחות
 
 ## החשבון שלי
 
-URL: https://-d6842d78.zappy5.app/account
+URL: https://example.com/account
 Description: החשבון שלי
 
 החשבון שלי - תכשירים לשלום בית
@@ -3333,7 +3333,7 @@ Description: החשבון שלי
 
 ## ההזמנה התקבלה!
 
-URL: https://-d6842d78.zappy5.app/order-success
+URL: https://example.com/order-success
 Description: תודה על ההזמנה
 
 ההזמנה התקבלה! - תכשירים לשלום בית
@@ -3590,7 +3590,7 @@ Description: תודה על ההזמנה
 
 ## מדיניות החזרות
 
-URL: https://-d6842d78.zappy5.app/return-policy
+URL: https://example.com/return-policy
 Description: מדיניות החזרת מוצרים - זכויותיכם להחזרה והחלפה בהתאם לחוק
 
 מדיניות החזרות - תכשירים לשלום בית
@@ -3876,7 +3876,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 ## פרטי המוצר
 
-URL: https://-d6842d78.zappy5.app/product/:slug
+URL: https://example.com/product/:slug
 Description: פרטי המוצר - תכשירים לשלום בית
 
 פרטי המוצר - תכשירים לשלום בית
@@ -4111,7 +4111,7 @@ Description: פרטי המוצר - תכשירים לשלום בית
 
 ## מוצרים
 
-URL: https://-d6842d78.zappy5.app/category/:slug
+URL: https://example.com/category/:slug
 Description: מוצרים - תכשירים לשלום בית
 
 מוצרים - תכשירים לשלום בית
@@ -4370,7 +4370,7 @@ Description: מוצרים - תכשירים לשלום בית
 
 ## מדיניות פרטיות
 
-URL: https://-d6842d78.zappy5.app/privacy
+URL: https://example.com/privacy
 Description: מדיניות הפרטיות שלנו - כיצד אנו אוספים, משתמשים ומגנים על המידע שלכם
 
 מדיניות פרטיות
@@ -4647,7 +4647,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 ## הצהרת נגישות
 
-URL: https://-d6842d78.zappy5.app/accessibility
+URL: https://example.com/accessibility
 Description: הצהרת הנגישות שלנו - מחויבותנו לנגישות דיגיטלית
 
 הצהרת נגישות
@@ -4933,7 +4933,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 ## תנאי שימוש
 
-URL: https://-d6842d78.zappy5.app/terms
+URL: https://example.com/terms
 Description: תנאי השימוש באתר - הזכויות והחובות של המשתמשים
 
 תנאי שימוש
@@ -5238,7 +5238,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 ## תודה על פנייתך
 
-URL: https://-d6842d78.zappy5.app/thank-you
+URL: https://example.com/thank-you
 Description: תכשירים לשלום בית - תודה על פנייתך
 
 תודה על פנייתך
